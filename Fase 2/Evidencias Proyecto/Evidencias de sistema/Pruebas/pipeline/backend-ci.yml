@@ -1,0 +1,45 @@
+# HDU-25 · Pipeline de validación del backend.
+# Cada push y Pull Request a main levanta PostgreSQL 15 + PostGIS 3.3 como
+# servicio, verifica que la API importe sin errores y ejecuta la suite pytest.
+# Un PR con el job en rojo no debe fusionarse (regla de protección de rama).
+name: Backend CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgis/postgis:15-3.3
+        env:
+          POSTGRES_DB: skate_app
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: ci_password
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d skate_app"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:ci_password@localhost:5432/skate_app
+      JWT_SECRET_KEY: ci-only-secret-key-not-used-anywhere-else
+      DEBUG: "1"
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Crear esquema local
+        run: python3 scripts/init_local_db.py
+      - name: Verificar que la API importa
+        run: python3 -c "import main"
+      - name: Ejecutar pruebas
+        run: python3 -m pytest tests -v --ignore=tests/rendimiento

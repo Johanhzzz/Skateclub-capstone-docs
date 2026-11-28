@@ -10,6 +10,28 @@ Desarrollado por **itería SYSTEMS** (estudio *GrindOps*) como proyecto **CAPSTO
 
 ---
 
+## ✅ Dónde está cada elemento de la pauta
+
+| Elemento | Dónde está |
+|---|---|
+| Documento de inicio de proyecto | [Definición del Proyecto APT (DOC-02)](Fase%201/Evidencias%20Grupales/Documentos%20de%20apoyo/Definicion_Proyecto_APT_SkateClub.docx) · [Guía 1.5](Fase%201/Evidencias%20Grupales/) |
+| Metodología declarada y justificada | Scrum — sección 4 del [Informe Final](Fase%202/Evidencias%20Grupales/) y [Plan de Sprints (DOC-05)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan_Sprints_SkateClub_v1.2.docx) |
+| Product Vision | [Documento de Visión del Producto (DOC-01)](Fase%201/Evidencias%20Grupales/Documentos%20de%20apoyo/Documento_Vision_Producto_SkateClub.docx) |
+| Product Backlog | [Backlog e Historias de Usuario (DOC-04)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Backlog_HDU_SkateClub_v1.1.docx) · [export de Jira (CSV)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/SkateClub_Jira_Historias.csv) |
+| Sprint Backlog | [Plan de Sprints (DOC-05)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan_Sprints_SkateClub_v1.2.docx) · capturas de Jira de cada sprint en [`Aplicación/capturas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/capturas/) |
+| Definition of Done | [Backlog e Historias de Usuario (DOC-04)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Backlog_HDU_SkateClub_v1.1.docx) · sección 4.3 del Informe Final |
+| **Retrospectivas** | [Retrospectivas de los Sprints (DOC-13)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Retrospectivas_Sprints_SkateClub_v1.0.docx) — Sprints 0 a 5 |
+| README del repositorio | Este archivo · README en cada carpeta de evidencias |
+| Arquitectura · Diagramas UML | [Diseño y Arquitectura Técnica (DOC-06)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Diseno_Arquitectura_SkateClub_v1.0.docx) |
+| Modelo de datos | [DER](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Base%20de%20datos/Modelo_Entidad_Relacion_SkateClub.png) · diccionario de datos en DOC-06 |
+| Requisitos no funcionales | [RNF (DOC-08)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/RNF_SkateClub_v1.0.docx) |
+| **Docker** | [`Evidencias de sistema/Docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Docker/) — Dockerfile, docker-compose.yml, .env.example y cómo levantarlo |
+| **Pruebas** | [`Evidencias de sistema/Pruebas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Pruebas/) — plan, código (61 pruebas pytest + Locust), pipeline CI y resultados · [Plan de Pruebas y QA (DOC-07)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan_Pruebas_QA_SkateClub_v1.0.docx) |
+| Manual técnico | [Manual Técnico y Guía de Despliegue (DOC-09)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Manual_Despliegue_Docker_SkateClub_v1.1.docx) |
+| Innovación | Sección 11 del Informe Final · [UX/UI Kit (DOC-10)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/UXUI_Kit_SkateClub_v1.0.docx) |
+
+---
+
 ## 🗂️ ¿Dónde está cada documento?
 
 ```
@@ -23,10 +45,12 @@ Skateclub-capstone-docs/
 │   ├── Evidencias Individuales/           # 2.1 Diario de reflexión de cada integrante
 │   ├── Evidencias Grupales/               # 2.4, 2.6 y planillas de evaluación
 │   └── Evidencias Proyecto/
-│       ├── Evidencias de documentación/   # ERS, backlog, sprints, diseño, QA, RNF, manual, UX/UI, informes
+│       ├── Evidencias de documentación/   # ERS, backlog, sprints, retrospectivas, diseño, QA, RNF, manual, UX/UI, informes
 │       └── Evidencias de sistema/
 │           ├── Aplicación/                # Capturas de la app y de Jira + salida de pruebas
-│           └── Base de datos/             # Modelo de datos y evidencias de la BD
+│           ├── Base de datos/             # Modelo de datos y evidencias de la BD
+│           ├── Docker/                    # Dockerfile, docker-compose.yml y .env.example
+│           └── Pruebas/                   # Código de las pruebas (pytest, Locust), pipeline CI y resultados
 └── Fase 3/                                # Presentación a comisión
     ├── Evidencias Individuales/           # 3.1 Diario de reflexión de cada integrante
     └── Evidencias Grupales/               # Presentación final y planilla de evaluación
@@ -45,6 +69,7 @@ Skateclub-capstone-docs/
 | ITS-SKC-DOC-07 | Plan de Pruebas y QA | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Plan_Pruebas_QA_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan_Pruebas_QA_SkateClub_v1.0.docx) |
 | ITS-SKC-DOC-08 | Requisitos No Funcionales (RNF) | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/RNF_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/RNF_SkateClub_v1.0.docx) |
 | ITS-SKC-DOC-09 | Manual Técnico y Guía de Despliegue (Docker) | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Manual_Despliegue_Docker_SkateClub_v1.1.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Manual_Despliegue_Docker_SkateClub_v1.1.docx) |
+| ITS-SKC-DOC-13 | Retrospectivas de los Sprints | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Retrospectivas_Sprints_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Retrospectivas_Sprints_SkateClub_v1.0.docx) |
 | ITS-SKC-DOC-10 | UX/UI Kit & Brand Guidelines | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/UXUI_Kit_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/UXUI_Kit_SkateClub_v1.0.docx) |
 | — | Carta Gantt (Excel) | [`Fase 1/Evidencias Grupales/Documentos de apoyo/Carta_Gantt_SkateClub.xlsx`](Fase%201/Evidencias%20Grupales/Documentos%20de%20apoyo/Carta_Gantt_SkateClub.xlsx) |
 
@@ -74,6 +99,9 @@ Skateclub-capstone-docs/
 | Grupal | Guía del Estudiante Fase 2 (2.4) | [`.docx`](Fase%202/Evidencias%20Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) |
 | Evidencias | Capturas de la app, de Jira (Sprints 1 a 5) y de pruebas (15) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/capturas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/capturas/) |
 | Evidencias | Salida de pytest del backend (23-11-2026, 61 pruebas) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/pruebas/pytest_backend_2026-11-23.txt`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/pruebas/pytest_backend_2026-11-23.txt) · ejecuciones anteriores y prueba de carga (Locust) en la misma carpeta |
+| Evidencias | Docker: Dockerfile, docker-compose.yml y .env.example | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Docker/) |
+| Evidencias | Pruebas: código (pytest y Locust), pipeline CI y resultados | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Pruebas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Pruebas/) |
+| Grupal | Retrospectivas de los Sprints (DOC-13) | [`.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Retrospectivas_Sprints_SkateClub_v1.0.docx) |
 | Evidencias | Detalle de cada evidencia | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/README.md`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/README.md) |
 
 ### 📁 Fase 3 — Presentación a comisión
@@ -149,12 +177,12 @@ El detalle (diagramas UML, DER y contratos de API) está en [ITS-SKC-DOC-06 — 
 
 ## 🚀 Despliegue local (Docker)
 
-> Estos pasos aplican al **repositorio de código del backend** (no a este repositorio de documentación). La guía completa está en ITS-SKC-DOC-09 — Manual Técnico y Guía de Despliegue v1.1.
+> Estos pasos aplican al **repositorio de código del backend** (no a este repositorio de documentación). Una copia del `Dockerfile`, el `docker-compose.yml` y el `.env.example` está en [`Evidencias de sistema/Docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Docker/). La guía completa está en ITS-SKC-DOC-09 — Manual Técnico y Guía de Despliegue v1.1.
 
 **Prerrequisitos:** Docker Engine 24+, Docker Compose v2, Flutter 3.38.5, Git.
 
 ```bash
-cp .env.example .env                    # variables locales (sin credenciales reales en el repo)
+cp .env.example .env                    # completar POSTGRES_PASSWORD y JWT_SECRET_KEY (sin credenciales reales en el repo)
 docker compose up --build -d            # PostgreSQL 15 + PostGIS 3.3 y la API; crea el esquema
 curl http://localhost:8000/api/ping     # verificar la API (Swagger en /docs)
 docker compose exec -w /app backend python3 -m pytest tests -v --ignore=tests/rendimiento

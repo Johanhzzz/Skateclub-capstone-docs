@@ -1,0 +1,5 @@
+# Dependencias solo de desarrollo y pruebas.
+# NO se instalan en Vercel: requirements.txt es el que usa el despliegue.
+#   pip install -r requirements.txt -r requirements-dev.txt
+#   pytest -q
+pytest
