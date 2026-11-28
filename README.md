@@ -28,6 +28,7 @@ Desarrollado por **itería SYSTEMS** (estudio *GrindOps*) como proyecto **CAPSTO
 | **Docker** | [`Evidencias de sistema/Docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Docker/) — Dockerfile, docker-compose.yml, .env.example y cómo levantarlo |
 | **Pruebas** | [`Evidencias de sistema/Pruebas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Pruebas/) — plan, código (61 pruebas pytest + Locust), pipeline CI y resultados · [Plan de Pruebas y QA (DOC-07)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan_Pruebas_QA_SkateClub_v1.0.docx) |
 | Manual técnico | [Manual Técnico y Guía de Despliegue (DOC-09)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Manual_Despliegue_Docker_SkateClub_v1.1.docx) |
+| Evaluación económica (VAN, TIR, ROI) | [Planilla Excel con fórmulas, sensibilidad y cuadre con el informe](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Evaluacion_Economica_SkateClub_v1.0.xlsx) · sección 10 del Informe Final |
 | Innovación | Sección 11 del Informe Final · [UX/UI Kit (DOC-10)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/UXUI_Kit_SkateClub_v1.0.docx) |
 
 ---
@@ -70,6 +71,7 @@ Skateclub-capstone-docs/
 | ITS-SKC-DOC-08 | Requisitos No Funcionales (RNF) | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/RNF_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/RNF_SkateClub_v1.0.docx) |
 | ITS-SKC-DOC-09 | Manual Técnico y Guía de Despliegue (Docker) | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Manual_Despliegue_Docker_SkateClub_v1.1.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Manual_Despliegue_Docker_SkateClub_v1.1.docx) |
 | ITS-SKC-DOC-13 | Retrospectivas de los Sprints | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Retrospectivas_Sprints_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Retrospectivas_Sprints_SkateClub_v1.0.docx) |
+| ITS-SKC-DOC-14 | Evaluación económica (VAN, TIR, ROI) — Excel | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Evaluacion_Economica_SkateClub_v1.0.xlsx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Evaluacion_Economica_SkateClub_v1.0.xlsx) |
 | ITS-SKC-DOC-10 | UX/UI Kit & Brand Guidelines | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/UXUI_Kit_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/UXUI_Kit_SkateClub_v1.0.docx) |
 | — | Carta Gantt (Excel) | [`Fase 1/Evidencias Grupales/Documentos de apoyo/Carta_Gantt_SkateClub.xlsx`](Fase%201/Evidencias%20Grupales/Documentos%20de%20apoyo/Carta_Gantt_SkateClub.xlsx) |
 
