@@ -6,7 +6,7 @@ SkateClub es una plataforma social y colaborativa para la comunidad skater: mapa
 
 Desarrollado por **itería SYSTEMS** (estudio *GrindOps*) como proyecto **CAPSTONE (PTY4614)** de Ingeniería en Informática, Duoc UC — sede Plaza Norte.
 
-> **Estado:** en desarrollo — Fase 2 (Desarrollo del Proyecto APT) · arquitectura modular por dominios (ADR 0001).
+> **Estado:** Fase 2 cerrada (informe final entregado) · próxima etapa: Fase 3, presentación a comisión · arquitectura modular por dominios (ADR 0001).
 
 ---
 
@@ -65,15 +65,15 @@ Skateclub-capstone-docs/
 | Tipo | Documento | Ubicación |
 |---|---|---|
 | Proyecto | Presentación del Informe Final (Fase 2) | [`.pptx`](Fase%202/Evidencias%20Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) |
-| Grupal | Informe Final Fase 2 (2.6) | [`.docx`](Fase%202/Evidencias%20Grupales/2.6_GuiaEstudiante_Fase%202_Informe%20Final%20Proyecto%20APT%20%28Espa%C3%B1ol%29.docx) |
+| Grupal | Informe Final Fase 2 (2.6) | [`.docx`](Fase%202/Evidencias%20Grupales/2.6_GuiaEstudiante_Fase%202_Informe%20Final%20Proyecto%20APT%20%28Espa%C3%B1ol%29.docx) · [`.pdf`](Fase%202/Evidencias%20Grupales/2.6_GuiaEstudiante_Fase%202_Informe%20Final%20Proyecto%20APT%20%28Espa%C3%B1ol%29.pdf) |
 | Grupal | Informe de Avance Fase 2 v2.0 | [`.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Informe_Avance_Fase2_SkateClub_v2.0.docx) · [`.pdf`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Informe_Avance_Fase2_SkateClub_v2.0.pdf) |
 | Grupal | Informe de Avance Fase 2 v1.0 (histórico) | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Informe_Avance_Fase2_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Informe_Avance_Fase2_SkateClub_v1.0.docx) |
 | Grupal | Historias de usuario exportadas a Jira (CSV) | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/SkateClub_Jira_Historias.csv`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/SkateClub_Jira_Historias.csv) |
 | Grupal | README técnico del proyecto | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/README.md`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/README.md) |
 | Individual | Diario de Reflexión Fase 2 (2.1) | [`Fase 2/Evidencias Individuales/`](Fase%202/Evidencias%20Individuales/) — Hernández / Herrera |
 | Grupal | Guía del Estudiante Fase 2 (2.4) | [`.docx`](Fase%202/Evidencias%20Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) |
-| Evidencias | Capturas de la app y de Jira (8) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/capturas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/capturas/) |
-| Evidencias | Salida de pytest del backend (12-10-2026) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/pruebas/pytest_backend_2026-10-12.txt`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/pruebas/pytest_backend_2026-10-12.txt) |
+| Evidencias | Capturas de la app, de Jira (Sprints 1 a 5) y de pruebas (15) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/capturas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/capturas/) |
+| Evidencias | Salida de pytest del backend (23-11-2026, 61 pruebas) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/pruebas/pytest_backend_2026-11-23.txt`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/pruebas/pytest_backend_2026-11-23.txt) · ejecuciones anteriores y prueba de carga (Locust) en la misma carpeta |
 | Evidencias | Detalle de cada evidencia | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/README.md`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/README.md) |
 
 ### 📁 Fase 3 — Presentación a comisión
