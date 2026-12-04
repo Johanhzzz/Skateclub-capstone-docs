@@ -111,6 +111,7 @@ Skateclub-capstone-docs/
 | Tipo | Documento | Ubicación |
 |---|---|---|
 | Grupal | Presentación Final del proyecto (Español) | [`.pptx`](Fase%203/Evidencias%20Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx) |
+| Individual | Diario de Reflexión Fase 3 (3.1) | [`Fase 3/Evidencias Individuales/`](Fase%203/Evidencias%20Individuales/) — Hernández |
 
 ---
 
