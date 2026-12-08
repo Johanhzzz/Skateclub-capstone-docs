@@ -1,0 +1,4 @@
+# Archivos del sistema y temporales de Office
+.DS_Store
+~$*
+*.tmp

@@ -4,7 +4,7 @@ Evidencia de pruebas del Proyecto APT: plan, código de las pruebas, pipeline y 
 
 ## 1. Plan de pruebas
 
-[Plan de Pruebas y QA (DOC-07)](../../Evidencias%20de%20documentaci%C3%B3n/Plan_Pruebas_QA_SkateClub_v1.0.docx): alcance, tipos de prueba, criterios de aceptación y entorno.
+[Plan de Pruebas y QA (DOC-07)](../../../Evidencias%20de%20documentaci%C3%B3n/Plan_Pruebas_QA_SkateClub_v1.0.docx): alcance, tipos de prueba, criterios de aceptación y entorno.
 Los resultados se resumen en la sección 7 del Informe Final de la Fase 2.
 
 ## 2. Código de las pruebas ([`codigo/`](codigo/))
@@ -27,11 +27,11 @@ Más detalle de cada suite y de los bugs que encontraron: [`codigo/README.md`](c
 GitHub Actions en cada push y Pull Request a `main` (HDU-25): levanta PostgreSQL 15 + PostGIS 3.3, crea el esquema,
 verifica que la API importe y ejecuta la suite. Un PR con el pipeline en rojo no se fusiona.
 
-## 4. Resultados ([`../Aplicación/pruebas/`](../Aplicaci%C3%B3n/pruebas/))
+## 4. Resultados (en esta carpeta)
 
 | Archivo | Resultado |
 |---|---|
-| `pytest_backend_2026-11-23.txt` | Suite completa al cierre: **61 aprobadas, 0 fallidas**. Captura: `../Aplicación/capturas/10_pytest_backend_2026-11-23.png`. |
+| `pytest_backend_2026-11-23.txt` | Suite completa al cierre: **61 aprobadas, 0 fallidas**. Captura: `../capturas/10_pytest_backend_2026-11-23.png`. |
 | `pytest_backend_2026-11-17.txt` | 61 aprobadas sobre una base nueva creada con `scripts/init_local_db.py`. |
 | `pytest_backend_2026-10-12.txt` | Suite del Sprint 1: 35 casos (34 aprobados, 1 omitido). |
 | `locust_resumen_2026-11-17.txt` · `locust_stats_2026-11-17.csv` | Carga: 50 usuarios durante 2 minutos, p95 agregado 28 ms, 0,07 % de errores (2 de 2.883 solicitudes). |
@@ -39,7 +39,7 @@ verifica que la API importe y ejecuta la suite. Un PR con el pipeline en rojo no
 ## 5. Cómo ejecutarlas
 
 ```bash
-# En el repositorio backend, con Docker levantado (ver ../Docker/README.md)
+# En el repositorio backend, con Docker levantado (ver ../docker/README.md)
 docker compose exec backend pip install -r requirements-dev.txt
 docker compose exec -w /app backend python3 -m pytest tests -v --ignore=tests/rendimiento
 

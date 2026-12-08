@@ -1,6 +1,6 @@
 # Evidencias — Fase 2 (Informe de Avance)
 
-Evidencias que respaldan el *Informe de Avance Fase 2* (`../../Evidencias de documentación/Informe_Avance_Fase2_SkateClub_v2.0.docx`, corte 12-10-2026) y el *Informe Final Fase 2* (`../../../Evidencias Grupales/`, corte 23-11-2026). El código de las pruebas está en [`../Pruebas/`](../Pruebas/) y la configuración Docker en [`../Docker/`](../Docker/).
+Evidencias que respaldan el *Informe de Avance Fase 2* (`../../Evidencias de documentación/Informe_Avance_Fase2_SkateClub_v2.0.docx`, corte 12-10-2026) y el *Informe Final Fase 2* (`../../../Evidencias Grupales/`, corte 23-11-2026). El código de las pruebas está en [`pruebas/`](pruebas/) y la configuración Docker en [`docker/`](docker/).
 
 ## Capturas (`capturas/`)
 

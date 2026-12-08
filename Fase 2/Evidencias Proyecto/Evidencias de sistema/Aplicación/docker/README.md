@@ -32,11 +32,11 @@ docker compose exec backend pip install -r requirements-dev.txt
 docker compose exec -w /app backend python3 -m pytest tests -v --ignore=tests/rendimiento
 ```
 
-Detalle de la suite y resultados en [`../Pruebas/`](../Pruebas/).
+Detalle de la suite y resultados en [`../pruebas/`](../pruebas/).
 
 ## Docker y el despliegue en producción
 
 Docker se usa como **entorno local reproducible** para desarrollo y pruebas (el mismo esquema que en la nube).
 Producción corre en **Vercel** (serverless) con la base en **Supabase** (PostgreSQL + PostGIS); este ajuste está
 justificado como A3 en el Informe Final. El paso a paso completo está en el
-[Manual Técnico y Guía de Despliegue (DOC-09)](../../Evidencias%20de%20documentaci%C3%B3n/Manual_Despliegue_Docker_SkateClub_v1.1.docx).
+[Manual Técnico y Guía de Despliegue (DOC-09)](../../../Evidencias%20de%20documentaci%C3%B3n/Manual_Despliegue_Docker_SkateClub_v1.1.docx).

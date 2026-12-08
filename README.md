@@ -25,8 +25,8 @@ Desarrollado por **itería SYSTEMS** (estudio *GrindOps*) como proyecto **CAPSTO
 | Arquitectura · Diagramas UML | [Diseño y Arquitectura Técnica (DOC-06)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Diseno_Arquitectura_SkateClub_v1.0.docx) |
 | Modelo de datos | [DER](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Base%20de%20datos/Modelo_Entidad_Relacion_SkateClub.png) · diccionario de datos en DOC-06 |
 | Requisitos no funcionales | [RNF (DOC-08)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/RNF_SkateClub_v1.0.docx) |
-| **Docker** | [`Evidencias de sistema/Docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Docker/) — Dockerfile, docker-compose.yml, .env.example y cómo levantarlo |
-| **Pruebas** | [`Evidencias de sistema/Pruebas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Pruebas/) — plan, código (61 pruebas pytest + Locust), pipeline CI y resultados · [Plan de Pruebas y QA (DOC-07)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan_Pruebas_QA_SkateClub_v1.0.docx) |
+| **Docker** | [`Evidencias de sistema/Aplicación/docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/docker/) — Dockerfile, docker-compose.yml, .env.example y cómo levantarlo |
+| **Pruebas** | [`Evidencias de sistema/Aplicación/pruebas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/pruebas/) — plan, código (61 pruebas pytest + Locust), pipeline CI y resultados · [Plan de Pruebas y QA (DOC-07)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Plan_Pruebas_QA_SkateClub_v1.0.docx) |
 | Manual técnico | [Manual Técnico y Guía de Despliegue (DOC-09)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Manual_Despliegue_Docker_SkateClub_v1.1.docx) |
 | Evaluación económica (VAN, TIR, ROI) | [Planilla Excel con fórmulas, sensibilidad y cuadre con el informe](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Evaluacion_Economica_SkateClub_v1.0.xlsx) · sección 10 del Informe Final |
 | Innovación | Sección 11 del Informe Final · [UX/UI Kit (DOC-10)](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/UXUI_Kit_SkateClub_v1.0.docx) |
@@ -48,10 +48,10 @@ Skateclub-capstone-docs/
 │   └── Evidencias Proyecto/
 │       ├── Evidencias de documentación/   # ERS, backlog, sprints, retrospectivas, diseño, QA, RNF, manual, UX/UI, informes
 │       └── Evidencias de sistema/
-│           ├── Aplicación/                # Capturas de la app y de Jira + salida de pruebas
-│           ├── Base de datos/             # Modelo de datos y evidencias de la BD
-│           ├── Docker/                    # Dockerfile, docker-compose.yml y .env.example
-│           └── Pruebas/                   # Código de las pruebas (pytest, Locust), pipeline CI y resultados
+│           ├── Aplicación/                # Capturas de la app y de Jira
+│           │   ├── docker/                # Dockerfile, docker-compose.yml y .env.example
+│           │   └── pruebas/               # Código de las pruebas (pytest, Locust), pipeline CI y resultados
+│           └── Base de datos/             # Modelo de datos y evidencias de la BD
 └── Fase 3/                                # Presentación a comisión
     ├── Evidencias Individuales/           # 3.1 Diario de reflexión de cada integrante
     └── Evidencias Grupales/               # Presentación final y planilla de evaluación
@@ -81,7 +81,7 @@ Skateclub-capstone-docs/
 |---|---|---|
 | Grupal | Formativa Fase 1 (1.4) | [`Fase 1/Evidencias Grupales/1.4_APT122_FormativaFase1.docx`](Fase%201/Evidencias%20Grupales/1.4_APT122_FormativaFase1.docx) |
 | Grupal | Guía del Estudiante Fase 1 (1.5) | [`Fase 1/Evidencias Grupales/1.5_GuiaEstudiante_Fase 1_Definicion Proyecto APT (Español).docx`](Fase%201/Evidencias%20Grupales/1.5_GuiaEstudiante_Fase%201_Definicion%20Proyecto%20APT%20(Espa%C3%B1ol).docx) |
-| Grupal | Planilla de Evaluación Fase 1 | [`Fase 1/Evidencias Grupales/PLANILLA DE EVALUACIÓN FASE 1.xlsx`](Fase%201/Evidencias%20Grupales/PLANILLA%20DE%20EVALUACI%C3%93N%20FASE%201.xlsx) |
+| Grupal | Planilla de Evaluación Fase 1 | [`Fase 1/Evidencias Grupales/PLANILLA DE EVALUACION FASE 1.xlsx`](Fase%201/Evidencias%20Grupales/PLANILLA%20DE%20EVALUACION%20FASE%201.xlsx) |
 | Grupal | Presentación del Proyecto | [`Fase 1/Evidencias Grupales/Presentación Proyecto.pptx`](Fase%201/Evidencias%20Grupales/Presentaci%C3%B3n%20Proyecto.pptx) |
 | Individual | Autoevaluación de Competencias (1.1) | [`Fase 1/Evidencias Individuales/`](Fase%201/Evidencias%20Individuales/) — Hernández / Herrera |
 | Individual | Diario de Reflexión Fase 1 (1.2) | [`Fase 1/Evidencias Individuales/`](Fase%201/Evidencias%20Individuales/) — Hernández / Herrera |
@@ -92,6 +92,8 @@ Skateclub-capstone-docs/
 | Tipo | Documento | Ubicación |
 |---|---|---|
 | Proyecto | Presentación del Informe Final (Fase 2) | [`.pptx`](Fase%202/Evidencias%20Proyecto/Presentaci%C3%B3n%20Proyecto.pptx) |
+| Grupal | Planilla de Evaluación Avance Fase 2 (la entrega el docente) | [`.xlsx`](Fase%202/Evidencias%20Grupales/PLANILLA%20DE%20EVALUACION%20AVANCE%20FASE%202.xlsx) |
+| Grupal | Planilla de Evaluación Final Fase 2 (la entrega el docente) | [`.xlsx`](Fase%202/Evidencias%20Grupales/PLANILLA%20DE%20EVALUACION%20FINAL%20FASE%202.xlsx) |
 | Grupal | Informe Final Fase 2 (2.6) | [`.docx`](Fase%202/Evidencias%20Grupales/2.6_GuiaEstudiante_Fase%202_Informe%20Final%20Proyecto%20APT%20%28Espa%C3%B1ol%29.docx) · [`.pdf`](Fase%202/Evidencias%20Grupales/2.6_GuiaEstudiante_Fase%202_Informe%20Final%20Proyecto%20APT%20%28Espa%C3%B1ol%29.pdf) |
 | Grupal | Informe de Avance Fase 2 v2.0 | [`.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Informe_Avance_Fase2_SkateClub_v2.0.docx) · [`.pdf`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Informe_Avance_Fase2_SkateClub_v2.0.pdf) |
 | Grupal | Informe de Avance Fase 2 v1.0 (histórico) | [`Fase 2/Evidencias Proyecto/Evidencias de documentación/Informe_Avance_Fase2_SkateClub_v1.0.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Informe_Avance_Fase2_SkateClub_v1.0.docx) |
@@ -101,8 +103,8 @@ Skateclub-capstone-docs/
 | Grupal | Guía del Estudiante Fase 2 (2.4) | [`.docx`](Fase%202/Evidencias%20Grupales/2.4_GuiaEstudiante_Fase%202_DesarrolloProyecto%20APT%20%28Espa%C3%B1ol%29.docx) |
 | Evidencias | Capturas de la app, de Jira (Sprints 1 a 5) y de pruebas (15) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/capturas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/capturas/) |
 | Evidencias | Salida de pytest del backend (23-11-2026, 61 pruebas) | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/pruebas/pytest_backend_2026-11-23.txt`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/pruebas/pytest_backend_2026-11-23.txt) · ejecuciones anteriores y prueba de carga (Locust) en la misma carpeta |
-| Evidencias | Docker: Dockerfile, docker-compose.yml y .env.example | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Docker/) |
-| Evidencias | Pruebas: código (pytest y Locust), pipeline CI y resultados | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Pruebas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Pruebas/) |
+| Evidencias | Docker: Dockerfile, docker-compose.yml y .env.example | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/docker/) |
+| Evidencias | Pruebas: código (pytest y Locust), pipeline CI y resultados | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/pruebas/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/pruebas/) |
 | Grupal | Retrospectivas de los Sprints (DOC-13) | [`.docx`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20documentaci%C3%B3n/Retrospectivas_Sprints_SkateClub_v1.0.docx) |
 | Evidencias | Detalle de cada evidencia | [`Fase 2/Evidencias Proyecto/Evidencias de sistema/Aplicación/README.md`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/README.md) |
 
@@ -110,6 +112,7 @@ Skateclub-capstone-docs/
 
 | Tipo | Documento | Ubicación |
 |---|---|---|
+| Grupal | Planilla de Evaluación Fase 3 (la entrega el docente) | [`.xlsx`](Fase%203/Evidencias%20Grupales/PLANILLA%20DE%20EVALUACI%C3%93N%20FASE%203.xlsx) |
 | Grupal | Presentación Final del proyecto (Español) | [`.pptx`](Fase%203/Evidencias%20Grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx) |
 | Individual | Diario de Reflexión Fase 3 (3.1) | [`Fase 3/Evidencias Individuales/`](Fase%203/Evidencias%20Individuales/) — Hernández |
 
@@ -180,7 +183,7 @@ El detalle (diagramas UML, DER y contratos de API) está en [ITS-SKC-DOC-06 — 
 
 ## 🚀 Despliegue local (Docker)
 
-> Estos pasos aplican al **repositorio de código del backend** (no a este repositorio de documentación). Una copia del `Dockerfile`, el `docker-compose.yml` y el `.env.example` está en [`Evidencias de sistema/Docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Docker/). La guía completa está en ITS-SKC-DOC-09 — Manual Técnico y Guía de Despliegue v1.1.
+> Estos pasos aplican al **repositorio de código del backend** (no a este repositorio de documentación). Una copia del `Dockerfile`, el `docker-compose.yml` y el `.env.example` está en [`Evidencias de sistema/Aplicación/docker/`](Fase%202/Evidencias%20Proyecto/Evidencias%20de%20sistema/Aplicaci%C3%B3n/docker/). La guía completa está en ITS-SKC-DOC-09 — Manual Técnico y Guía de Despliegue v1.1.
 
 **Prerrequisitos:** Docker Engine 24+, Docker Compose v2, Flutter 3.38.5, Git.
 
